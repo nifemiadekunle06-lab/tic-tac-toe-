@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How I Got Here — Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <span class="nav-logo">✕ Tic Tac Toe ○</span>
+    <div class="nav-links">
+      <a href="index.html">Game</a>
+      <a href="how-i-got-here.html" class="active">How I Got Here</a>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="page-container">
+
+    <div class="page-hero">
+      <h1>How I Got Here</h1>
+      <p>
+        This page documents the major prompts that shaped this project —
+        from the initial idea to the finished, deployable website.
+        Each prompt pushed the project one step further.
+      </p>
+    </div>
+
+    <div class="prompt-list">
+
+      <div class="prompt-card">
+        <div class="prompt-number">Prompt 01</div>
+        <div class="prompt-text">
+          Create a complete public website for a Tic Tac Toe game.
+        </div>
+        <div class="prompt-explanation">
+          This was the spark. The goal was clear from the start: a <em>complete</em>
+          website — not just a snippet of game logic, but a fully designed,
+          multi-page experience ready for the real web. Setting high expectations
+          at the very first prompt shaped every decision that followed, from the
+          dark theme to the animated board.
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-number">Prompt 02</div>
+        <div class="prompt-text">
+          Include a home page with the game. Add a scoreboard for X wins,
+          O wins, and ties. Add a reset game button and reset scoreboard button.
+        </div>
+        <div class="prompt-explanation">
+          Here the feature set locked in. A persistent scoreboard (backed by
+          <code>localStorage</code>) meant scores survive a page refresh.
+          The two reset buttons give players full control — reset just the board,
+          or wipe the slate entirely. Defining these features early prevented
+          scope creep later.
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-number">Prompt 03</div>
+        <div class="prompt-text">
+          Make it mobile-friendly.
+        </div>
+        <div class="prompt-explanation">
+          A deceptively simple requirement that touched almost every CSS decision.
+          The board uses <code>min(360px, 90vw)</code> so it always fits on small
+          screens. Font sizes use <code>clamp()</code> to scale fluidly. Buttons
+          are large enough to tap comfortably. The layout was tested at 375 px
+          (iPhone SE) all the way up to 1440 px wide.
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-number">Prompt 04</div>
+        <div class="prompt-text">
+          Create a second page called "How I Got Here." On that page, list the
+          major prompts used for this project and write a short explanation
+          under each prompt.
+        </div>
+        <div class="prompt-explanation">
+          This page! The idea was to make the creative process transparent —
+          a kind of behind-the-scenes director's commentary. It also turned
+          the project from a single-page app into a real multi-page site,
+          requiring working navigation between pages.
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-number">Prompt 05</div>
+        <div class="prompt-text">
+          Use only HTML, CSS, and JavaScript so it can deploy easily
+          on GitHub Pages.
+        </div>
+        <div class="prompt-explanation">
+          Choosing vanilla HTML/CSS/JS over a framework was a deliberate
+          trade-off. No build step, no <code>node_modules</code>, no CI pipeline —
+          just three files and a git push. GitHub Pages serves static files
+          for free, which made this constraint a practical feature, not a
+          limitation.
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-number">Prompt 06</div>
+        <div class="prompt-text">
+          I want to deploy this as a public website. Choose the easiest free
+          option and give me step-by-step instructions. I want to use GitHub Pages.
+        </div>
+        <div class="prompt-explanation">
+          This prompt confirmed the deployment target and asked for actionable
+          steps. GitHub Pages was the right call: free, reliable, zero server
+          maintenance, and custom domain support if needed later. The final
+          output includes a complete deployment guide so anyone can go from
+          zero to live in under ten minutes.
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-number">Prompt 07</div>
+        <div class="prompt-text">
+          Create the final project files: index.html, style.css, script.js,
+          and how-i-got-here.html. Make sure the navigation links work and
+          the site is ready for GitHub Pages.
+        </div>
+        <div class="prompt-explanation">
+          The closing prompt tied everything together. It was a quality check —
+          verify the nav links are correct relative paths, confirm all four
+          files exist, and ensure the site works as a cohesive whole before
+          handing it off. This is the file you're reading right now. ✓
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Built with ❤️ and deployed on GitHub Pages</p>
+  </footer>
+
+</body>
+</html>

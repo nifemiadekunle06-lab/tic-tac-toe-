@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <span class="nav-logo">✕ Tic Tac Toe ○</span>
+    <div class="nav-links">
+      <a href="index.html" class="active">Game</a>
+      <a href="how-i-got-here.html">How I Got Here</a>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <h1 class="title">Tic Tac Toe</h1>
+
+    <!-- STATUS -->
+    <div class="status-box">
+      <p id="status-text">Player <span class="x-color">X</span>'s turn</p>
+    </div>
+
+    <!-- BOARD -->
+    <div class="board" id="board" role="grid" aria-label="Tic Tac Toe board">
+      <button class="cell" data-index="0" aria-label="Cell 1"></button>
+      <button class="cell" data-index="1" aria-label="Cell 2"></button>
+      <button class="cell" data-index="2" aria-label="Cell 3"></button>
+      <button class="cell" data-index="3" aria-label="Cell 4"></button>
+      <button class="cell" data-index="4" aria-label="Cell 5"></button>
+      <button class="cell" data-index="5" aria-label="Cell 6"></button>
+      <button class="cell" data-index="6" aria-label="Cell 7"></button>
+      <button class="cell" data-index="7" aria-label="Cell 8"></button>
+      <button class="cell" data-index="8" aria-label="Cell 9"></button>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="btn-row">
+      <button class="btn btn-primary" id="reset-game-btn">🔄 Reset Game</button>
+      <button class="btn btn-secondary" id="reset-score-btn">🗑️ Reset Scoreboard</button>
+    </div>
+
+    <!-- SCOREBOARD -->
+    <section class="scoreboard" aria-label="Scoreboard">
+      <h2>Scoreboard</h2>
+      <div class="score-grid">
+        <div class="score-card x-card">
+          <span class="score-label">Player X</span>
+          <span class="score-value" id="score-x">0</span>
+          <span class="score-sub">Wins</span>
+        </div>
+        <div class="score-card tie-card">
+          <span class="score-label">Ties</span>
+          <span class="score-value" id="score-tie">0</span>
+          <span class="score-sub">Draws</span>
+        </div>
+        <div class="score-card o-card">
+          <span class="score-label">Player O</span>
+          <span class="score-value" id="score-o">0</span>
+          <span class="score-sub">Wins</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Built with ❤️ and deployed on GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
